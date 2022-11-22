@@ -23,4 +23,10 @@ Nemo provides sketch tools to draw a motif on an empty canvas.
 Nemo enables importing a JSON file that was previously exported from the interface.
 
 ### Edit Properties 
+#### Add Property
+![edit](https://user-images.githubusercontent.com/3071179/203391833-48dd0ea4-a341-4a01-a453-570974ff387e.gif)
+
+
+#### Delete Node or Edge
+![delete](https://user-images.githubusercontent.com/3071179/203392842-6266c7d4-b5ef-49f9-aec2-b965d5077511.gif)
 

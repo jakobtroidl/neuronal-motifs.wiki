@@ -1,11 +1,13 @@
 Nemo takes a simple motif sketch to create a graph query for finding motif instances in a massive connectomics database. Nemo supports two ways of sketching a motif such as sketching from scratch and importing from JSON. 
 
-### Sketch from scratch 
+## Sketch from scratch 
+You can draw a motif sketch with sketch tools. You can use the *draw node* tool to add nodes and connect them with the *draw edge* tool. You can change the position of nodes with the *move* tool.
+
 ![sketch](https://user-images.githubusercontent.com/3071179/203367460-1ee3e508-3009-4fa1-bee8-f12b28cb22ae.gif)
 
-Nemo provides sketch tools to draw a motif on an empty canvas.
 
-#### Sketch tools
+
+### Sketch Tools
 | Tool name       | Icon | Description                 |
 | :---------------|:---  | :-------------               | 
 | Draw Node       | <img src="https://github.com/google/material-design-icons/blob/master/symbols/web/circle/materialsymbolssharp/circle_fill1_24px.svg" height=25> | Add a node to the sketch    | 
@@ -17,16 +19,22 @@ Nemo provides sketch tools to draw a motif on an empty canvas.
 | Import Motif    | <img src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.x/svgs/solid/file-import.svg" height=25> | Import previously exported sketch         |
 | Export Motif    | <img src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.x/svgs/solid/file-export.svg" height=25> | Export the sketch to JSON file            |
 
-### Import from JSON 
+
+## Import from JSON 
+You can import JSON file that was previously exported from the interface with *import motif* tool. It fits responsively regardless of the size of the previous sketch panel.
+
 ![import](https://user-images.githubusercontent.com/3071179/203353734-c16f1dbd-8bfe-4ccd-9173-99a67e2353d9.gif)
 
-Nemo enables importing a JSON file that was previously exported from the interface.
 
-### Edit Properties 
-#### Add Property
+## Edit Properties 
+### Add Property
+If you want to search by adding more specific constraints, you can use the *edit properties* tool to specify specific node types or specific neurons. You can also provide a weight of the connection between two nodes.
+
 ![edit](https://user-images.githubusercontent.com/3071179/203393960-a633b400-2823-4249-a72e-6347b96d4e69.gif)
 
-#### Delete Node or Edge
+### Delete Node or Edge
+If you want to delete only node or edge, you can do so in the *edit properties* tool. Deleting a node also deletes all adjacent edges.
+
 ![delete](https://user-images.githubusercontent.com/3071179/203393766-3242efdc-e08c-4341-97b5-222857cf860a.gif)
 
 

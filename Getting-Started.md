@@ -1,41 +1,7 @@
-## For Developer 
-### Installation
+## Installation
+[See this instruction](https://github.com/jakobtroidl/neuronal-motifs/blob/main/README.md).
 
-Requirements: 
-* [`Node.js`](https://nodejs.org/en/)
-* [`conda`](https://conda.io/projects/conda/en/latest/user-guide/install/index.html)
-
-Clone the repository:
-```bash
-git clone https://github.com/jakobtroidl/neuronal-motifs.git && cd neuronal-motifs
-```
-
-Install/activate the conda environmeny and start the backend:
-```bash
-cd neuronal_motifs/server/
-conda env create -f environment.yml && conda activate neuronal-motifs
-python main.py
-```
-
-From the root directory of the repository, install frontend dependencies and start the frontend:
-```bash
-cd neuronal_motifs/client/
-npm install
-npm run start
-```
-
-The application is accessible under http://localhost:3000/
-
-### Development
-- In PyCharm make sure the client and source directory are set as the source root (right click directory > mark directory as > source root)
-
-### Download Cache
-Instead of downloading the neurons from data server (https://neuprint.janelia.org/) each time, we will store the date to a local folder and load the data from the folder.
-- [Click here](https://drive.google.com/file/d/1HKMRcnVgAtyc9pIsJ3gIyj4-fs0hfVcL/view?usp=share_link) to download the cache 
-- Unzip to `neunonal_motifs/server/cache/data/neurons/`
-
-## For both Developer and Scientist
-### Set Auth Token
+## Set Auth Token
 Please add your personal neuPrint authentication token under `Settings > Auth Token`. You can find your token [here](https://neuprint.janelia.org/account). 
 
 ## Interface

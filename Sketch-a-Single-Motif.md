@@ -3,9 +3,7 @@ Nemo takes a simple motif sketch to create a graph query for finding motif insta
 ## Sketch from scratch 
 You can draw a motif sketch with sketch tools. You can use the *draw node* tool to add nodes and connect them with the *draw edge* tool. You can change the position of nodes with the *move* tool.
 
-![sketch](https://user-images.githubusercontent.com/3071179/203367460-1ee3e508-3009-4fa1-bee8-f12b28cb22ae.gif)
-
-
+![sketch](https://user-images.githubusercontent.com/3071179/203495177-5854207b-6962-4766-b165-1f9793e0cc12.gif)
 
 ### Sketch Tools
 | Tool name       | Icon | Description                 |
@@ -19,22 +17,23 @@ You can draw a motif sketch with sketch tools. You can use the *draw node* tool 
 | Import Motif    | <img src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.x/svgs/solid/file-import.svg" height=25> | Import previously exported sketch         |
 | Export Motif    | <img src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.x/svgs/solid/file-export.svg" height=25> | Export the sketch to JSON file            |
 
+### Edit Properties 
+#### Add Property
+If you want to search by adding more specific constraints, you can use the *edit properties* tool to specify specific node types or specific neurons. You can also provide a weight of the connection between two nodes.
+
+![edit](https://user-images.githubusercontent.com/3071179/203495237-87f117ec-71e7-4834-8529-3050b1dbe1a3.gif)
+
+
+#### Delete Node or Edge
+If you want to delete an only node or edge, you can do so in the *edit properties* tool. Deleting a node also deletes all adjacent edges.
+
+![delete](https://user-images.githubusercontent.com/3071179/203495260-9605f2ef-0131-4ff6-9f33-fb6c8c5e172b.gif)
 
 ## Import from JSON 
 You can import JSON file that was previously exported from the interface with *import motif* tool. It fits responsively regardless of the size of the previous sketch panel.
 
-![import](https://user-images.githubusercontent.com/3071179/203353734-c16f1dbd-8bfe-4ccd-9173-99a67e2353d9.gif)
+![import](https://user-images.githubusercontent.com/3071179/203495209-5d4660ad-1f3e-43a7-aac3-cdaa1d04053f.gif)
 
 
-## Edit Properties 
-### Add Property
-If you want to search by adding more specific constraints, you can use the *edit properties* tool to specify specific node types or specific neurons. You can also provide a weight of the connection between two nodes.
-
-![edit](https://user-images.githubusercontent.com/3071179/203393960-a633b400-2823-4249-a72e-6347b96d4e69.gif)
-
-### Delete Node or Edge
-If you want to delete only node or edge, you can do so in the *edit properties* tool. Deleting a node also deletes all adjacent edges.
-
-![delete](https://user-images.githubusercontent.com/3071179/203393766-3242efdc-e08c-4341-97b5-222857cf860a.gif)
 
 

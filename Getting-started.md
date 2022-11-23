@@ -31,7 +31,7 @@ The application is accessible under http://localhost:3000/
 
 ### Download Cache
 Instead of downloading the neurons from data server (https://neuprint.janelia.org/) each time, we will store the date to a local folder and load the data from the folder.
-- Click to download the cache 
+- [Click here](https://drive.google.com/file/d/1HKMRcnVgAtyc9pIsJ3gIyj4-fs0hfVcL/view?usp=share_link) to download the cache 
 - Unzip to `neunonal_motifs/server/cache/data/neurons/`
 
 ## For both Developer and Scientist

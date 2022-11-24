@@ -7,7 +7,7 @@ If you assign the bodyID to a specific node by using the context menu located ne
 
 After adding the constraints, press the search button and explore multiple motif instances. 
 
-![consecutive](https://user-images.githubusercontent.com/3071179/203615886-ebe2e9fe-ec68-41a4-86b2-0a531fdc07e1.gif)
+![con22](https://user-images.githubusercontent.com/3071179/203853186-e9cda2d8-c0a5-4528-ac73-5e2695528b41.gif)
 
 ## Visualizing the Motif Chains
 The selection tab shows a list of currently rendered motif instances. The selected motif instance is colored, and other motif instances are grayed out. Also, you can delete the motif instance from the list.

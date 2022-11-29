@@ -1,4 +1,4 @@
-Nemo takes a simple motif sketch to create a graph query for finding motif instances in a massive connectomics database. Nemo supports two ways of sketching a motif such as sketching from scratch and importing from JSON. 
+Vimo takes a simple motif sketch to create a graph query for finding motif instances in a massive connectomics database. Vimo supports two ways of sketching a motif such as sketching from scratch and importing from JSON. 
 
 ## Sketch from scratch 
 You can draw a motif sketch with sketch tools. You can use the *draw node* tool to add nodes and connect them with the *draw edge* tool. You can change the position of nodes with the *move* tool.

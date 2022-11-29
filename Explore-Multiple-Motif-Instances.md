@@ -1,5 +1,5 @@
 ## Searching Motif-based Synaptic Chains
-Nemo supports the identification of motif chains where a motif is used repeatedly to form a longer synaptic chain. For consecutive searches, a quick menu that allows you to assign a specific neuron ID to a specific node in the search results is provided. 
+Vimo supports the identification of motif chains where a motif is used repeatedly to form a longer synaptic chain. For consecutive searches, a quick menu that allows you to assign a specific neuron ID to a specific node in the search results is provided. 
 
 If you assign the bodyID to a specific node by using the context menu located next to the specific node, you can see that the bodyID is assigned as a property of the node.
 

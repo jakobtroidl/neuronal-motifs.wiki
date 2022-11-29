@@ -1,7 +1,7 @@
 ### [Getting Started](https://github.com/jakobtroidl/neuronal-motifs/wiki)
 - [Installation](https://github.com/jakobtroidl/neuronal-motifs/blob/main/README.md)
 - [Set Auth Token](https://github.com/jakobtroidl/neuronal-motifs/wiki#set-auth-token) 
-- [Interface](https://github.com/jakobtroidl/neuronal-motifs/wiki#interface)
+- [Overview](https://github.com/jakobtroidl/neuronal-motifs/wiki#overview)
 
 ### [Sketch a Single Motif](https://github.com/jakobtroidl/neuronal-motifs/wiki/Sketch-a-Single-Motif)
 - [Sketch from Scratch](https://github.com/jakobtroidl/neuronal-motifs/wiki/Sketch-a-Single-Motif#sketch-from-scratch)

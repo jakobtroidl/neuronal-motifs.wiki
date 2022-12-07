@@ -1,4 +1,4 @@
-Nemo takes a simple motif sketch to create a graph query for finding motif instances in a massive connectomics database. Nemo supports two ways of sketching a motif such as sketching from scratch and importing from JSON. 
+Vimo takes a simple motif sketch to create a graph query for finding motif instances in a massive connectomics database. Vimo supports two ways of sketching a motif such as sketching from scratch and importing from JSON. 
 
 ## Sketch from scratch 
 You can draw a motif sketch with sketch tools. You can use the *draw node* tool to add nodes and connect them with the *draw edge* tool. You can change the position of nodes with the *move* tool.
@@ -21,6 +21,43 @@ You can draw a motif sketch with sketch tools. You can use the *draw node* tool 
 #### Add Property
 If you want to search by adding more specific constraints, you can use the *edit properties* tool to specify specific node types or specific neurons. You can also provide a weight of the connection between two nodes.
 
+Node and edge each have a group of properties that can be added.
+
+<table>
+<thead>
+<tr>
+<th align="left">Element</th>
+<th align="left">Property Group</th>
+<th align="left">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td rowspan="3">Node</td>
+<td>Brain Region</td>
+<td>Neuron locations</td>
+</tr>
+<tr>
+<td>Type</td>
+<td>Neuron types</td>
+</tr>
+<tr>
+<td>bodyID</td>
+<td>Particular neuron's ID</td>
+</tr>
+<tr>
+<td rowspan="2">Edge</td>
+<td>Brain Region</td>
+<td>Synapse locations</td>
+</tr>
+<tr>
+<td>Weight</td>
+<td>Connectivity strengths</td>
+</tr>
+</tbody>
+</table>
+
+
 ![edit](https://user-images.githubusercontent.com/3071179/203495237-87f117ec-71e7-4834-8529-3050b1dbe1a3.gif)
 
 
@@ -30,7 +67,9 @@ If you want to delete an only node or edge, you can do so in the *edit propertie
 ![delete](https://user-images.githubusercontent.com/3071179/203495260-9605f2ef-0131-4ff6-9f33-fb6c8c5e172b.gif)
 
 ## Import from JSON 
-You can import JSON file that was previously exported from the interface with *import motif* tool. It fits responsively regardless of the size of the previous sketch panel.
+You can import JSON file that was previously exported from the interface with *import motif* tool. It fits responsively regardless of the size of the previous sketch panel. 
+
+You can find examples of motifs [here](https://github.com/jakobtroidl/neuronal-motifs/blob/main/example_motifs) that were sketched while interviewing a neurobiologist.
 
 ![import](https://user-images.githubusercontent.com/3071179/203495209-5d4660ad-1f3e-43a7-aac3-cdaa1d04053f.gif)
 

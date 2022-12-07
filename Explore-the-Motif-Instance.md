@@ -1,7 +1,7 @@
 ## Visualizing the Motif Instance
 Motif instances with patterns matching the motif sketch can be found in the results table. Click on one of the results to render the motif instance in the viewer. 
 
-![visualize](https://user-images.githubusercontent.com/3071179/203496513-b9d9328f-b35b-4ad5-b295-b19a4d7fbc6f.gif)
+![visualize](https://user-images.githubusercontent.com/3071179/203849697-597bab4d-761c-4942-9d31-4cb2f08f9705.gif)
 
 
 ## Highlighting Synapses

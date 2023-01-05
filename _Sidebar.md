@@ -15,3 +15,7 @@
 ### [Explore Multiple Motif Instances](https://github.com/jakobtroidl/neuronal-motifs/wiki/Explore-Multiple-Motif-Instances)
 - [Searching Motif-based Synaptic Chains](https://github.com/jakobtroidl/neuronal-motifs/wiki/Explore-Multiple-Motif-Instances#searching-motif-based-synaptic-chains)
 - [Visualizing the Motif Chains](https://github.com/jakobtroidl/neuronal-motifs/wiki/Explore-Multiple-Motif-Instances#visualizing-the-motif-chains)
+
+### [Development](https://github.com/jakobtroidl/neuronal-motifs/wiki/Development)
+- [Contributing](https://github.com/jakobtroidl/neuronal-motifs/wiki/Development#contributing)
+- [Deployment](https://github.com/jakobtroidl/neuronal-motifs/wiki/Development#deployment)

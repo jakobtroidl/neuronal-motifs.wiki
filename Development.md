@@ -2,7 +2,7 @@
 coming soon
 
 ### Deployment
-Vimo uses Google Cloud Run as a hosting platform. Both the frontend end and the backend are deployed as individual services in Cloud Run. 
+Vimo uses [Google Cloud Run](https://cloud.google.com/run) as a hosting platform. Both the frontend end and the backend are deployed as individual services in Cloud Run. 
 
 ```bash
 # Deploy the backend

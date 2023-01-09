@@ -1,5 +1,5 @@
 ## Installation
-[See this instruction](https://github.com/jakobtroidl/neuronal-motifs/blob/main/README.md).
+[See instructions](https://github.com/jakobtroidl/neuronal-motifs/blob/main/README.md).
 
 ## Set Authentication Token
 Add your personal neuPrint authentication token under `Settings > Auth Token`. You can find your token [here](https://neuprint.janelia.org/account). 
